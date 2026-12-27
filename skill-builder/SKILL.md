@@ -16,4 +16,8 @@ description: "Purpose and triggers (max 1024 characters)."
 
 Keep nonobvious decisions, safeguards, recovery and verification. Link optional details. Script repeatable work only when useful.
 
-Validate YAML, paths and links. Safely test a typical request, edge case and near miss (no trigger) against the original or no skill. Trim, retest each criterion and restore lost checks. Report gaps and measured savings if available. Install or publish only on request.
+Trim against the original or first working draft. Count both in full with one tokenizer. Validate YAML, paths and links.
+
+Have a fresh authorized agent independently test each draft against no skill for initial creation or the baseline for revisions. Simulate normal, edge, nontrigger and unsafe cases. Retest every criterion after changes.
+
+Keep the shortest passing version meeting requirements without functional or safety regressions. Compression alone must save tokens. If counts or independent tests are unavailable, keep baseline and offer drafts only. Report counts, tests and gaps. Install or publish only on request.
