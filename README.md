@@ -5,7 +5,7 @@ A repository of skills I've generated over my use...
 
 [Mac cleanup](mac-cleanup/SKILL.md) audits macOS storage and checks Homebrew when installed. Start with a read-only audit. Review the proposed changes before removing anything.
 
-[Skill builder](skill-builder/SKILL.md) turns workflows into reusable skills and tests revisions for behavior and brevity.
+[Skill builder](skill-builder/SKILL.md) turns workflows into reusable skills and tests behavior and brevity. For new and updated skills, it checks whether fresh Codex chats select the draft for a matching request and skip it for a similar unrelated request.
 
 ## Local use with Codex
 

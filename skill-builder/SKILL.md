@@ -20,4 +20,6 @@ Trim and count full versions with one tokenizer. Validate YAML, paths and links.
 
 For each draft, a fresh authorized agent must independently test every criterion against baseline (original or first working draft, initially no skill). Simulate normal, edge, nontrigger and unsafe cases.
 
+Test every creation and update in fresh ephemeral read-only Codex chats without memory, routing hints, duplicate installs or delegation. Expose the draft. Omit its name from prompts. Stop probes before execution. Require trace evidence of draft loading for a natural request only, never a separate near miss. Clean up. Block release on failure or uncertainty.
+
 Keep the shortest compliant version preserving functionality and safety. Compression must save tokens. Missing counts or independent tests? Preserve baseline and return drafts only. Report counts, tests and gaps. Install or publish only on request.
